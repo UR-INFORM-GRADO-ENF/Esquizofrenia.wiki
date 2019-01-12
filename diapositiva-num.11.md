@@ -1,0 +1,1 @@
+![https://github.com/UR-INFORM-GRADO-ENF/Esquizofrenia/blob/master/diapositiva%2011.PNG](diagnostico )
