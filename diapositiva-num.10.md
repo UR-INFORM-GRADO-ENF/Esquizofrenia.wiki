@@ -1,0 +1,1 @@
+![https://github.com/UR-INFORM-GRADO-ENF/Esquizofrenia/blob/master/diapositiva%2010.PNG](tipos de esquizofrenia )
