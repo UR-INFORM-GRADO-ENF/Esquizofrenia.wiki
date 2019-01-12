@@ -1,0 +1,1 @@
+![https://github.com/UR-INFORM-GRADO-ENF/Esquizofrenia/blob/master/POSTER%20(1).pptx](poster )
