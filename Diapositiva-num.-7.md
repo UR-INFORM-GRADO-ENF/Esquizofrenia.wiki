@@ -1,1 +1,1 @@
-[https://github.com/UR-INFORM-GRADO-ENF/Esquizofrenia/blob/master/diapositiva%207.PNG](sintomas)
+![https://github.com/UR-INFORM-GRADO-ENF/Esquizofrenia/blob/master/diapositiva%207.PNG](sintomas)
